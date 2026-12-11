@@ -14,6 +14,7 @@ project:
     - file: lecture_16_example.ipynb
     - file: project1ME.ipynb
     - file: Project2.ipynb
+    - file: Project3.ipynb
     
 site:
   template: book-theme
